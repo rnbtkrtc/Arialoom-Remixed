@@ -1,0 +1,2732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1066</width>
+    <height>605</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1066</width>
+    <height>605</height>
+   </size>
+  </property>
+  <property name="palette">
+   <palette>
+    <active>
+     <colorrole role="Window">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>36</red>
+        <green>36</green>
+        <blue>36</blue>
+       </color>
+      </brush>
+     </colorrole>
+     <colorrole role="Highlight">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>0</red>
+        <green>0</green>
+        <blue>0</blue>
+       </color>
+      </brush>
+     </colorrole>
+     <colorrole role="AlternateBase">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>0</red>
+        <green>0</green>
+        <blue>0</blue>
+       </color>
+      </brush>
+     </colorrole>
+    </active>
+    <inactive>
+     <colorrole role="Window">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>36</red>
+        <green>36</green>
+        <blue>36</blue>
+       </color>
+      </brush>
+     </colorrole>
+     <colorrole role="Highlight">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>0</red>
+        <green>0</green>
+        <blue>0</blue>
+       </color>
+      </brush>
+     </colorrole>
+     <colorrole role="AlternateBase">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>0</red>
+        <green>0</green>
+        <blue>0</blue>
+       </color>
+      </brush>
+     </colorrole>
+    </inactive>
+    <disabled>
+     <colorrole role="Base">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>36</red>
+        <green>36</green>
+        <blue>36</blue>
+       </color>
+      </brush>
+     </colorrole>
+     <colorrole role="Window">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>36</red>
+        <green>36</green>
+        <blue>36</blue>
+       </color>
+      </brush>
+     </colorrole>
+     <colorrole role="AlternateBase">
+      <brush brushstyle="SolidPattern">
+       <color alpha="255">
+        <red>0</red>
+        <green>0</green>
+        <blue>0</blue>
+       </color>
+      </brush>
+     </colorrole>
+    </disabled>
+   </palette>
+  </property>
+  <property name="mouseTracking">
+   <bool>true</bool>
+  </property>
+  <property name="focusPolicy">
+   <enum>Qt::FocusPolicy::NoFocus</enum>
+  </property>
+  <property name="windowTitle">
+   <string>Arialoom Remixed</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="resources.qrc">
+    <normaloff>:/new/icons/Images/ArialoomRemixed.png</normaloff>:/new/icons/Images/ArialoomRemixed.png</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* VARS_START
+[theme=&quot;dark&quot;] | __MENU_BG__ -&gt; #1A1A1A | __MENU_BORDER__ -&gt; 1px solid #444 | __MENU_ITEM_BG__ -&gt; #1A1A1A | __MENU_ITEM_SEL__ -&gt; #333333 | __MENU_ITEM_DIS__ -&gt; #666666 | __LINEEDIT_BG__ -&gt; #303030 | __CHECK_BG__ -&gt; #252525 | __CHECK_HOVER__ -&gt; #353535 | __CHECK_IMG__ -&gt; url(:/new/icons/Images/uncheck_white.png) | __CHECKED_IMG__ -&gt; url(:/new/icons/Images/check_white.png) | __FRAME_BG__ -&gt; #121212 | __SEC_BG__ -&gt; #1E1E1E | __ACCENT_BG__ -&gt; #2D2D2D | __FRAME2_BTN__ -&gt; #1E1E1E | __FRAME2_BTN_H__ -&gt; #2A2A2A | __FRAME2_BTN_P__ -&gt; #353535 | __HORIZ_BTN__ -&gt; #333333 | __HORIZ_BTN_H__ -&gt; #444444 | __HORIZ_BTN_P__ -&gt; #555555 | __SCROLL_BTN__ -&gt; #121212 | __SCROLL_BTN_H__ -&gt; #1E1E1E | __SCROLL_BTN_P__ -&gt; #282828 | __SONGLIST_BTN__ -&gt; #333333 | __SONGLIST_BTN_H__ -&gt; #444444 | __SONGLIST_BTN_P__ -&gt; #555555 | __TEXT_MAIN__ -&gt; #FFFFFF | __TEXT_DIM__ -&gt; #A0A0A0 | __SETTINGS_BG__ -&gt; #1A1A1A | __COMBO_BG__ -&gt; #2D2D2D | __COMBO_ARROW__ -&gt; url(:/new/icons/Images/down_arrow_white.png) | __COMBO_ITEM_BG__ -&gt; #2A2A2A | __COMBO_ITEM_SEL__ -&gt; #444444 | __COMBO_TEXT__ -&gt; #FFFFFF | __LINEEDIT_DIS__ -&gt; #222222 | __LINEEDIT_DIS_TEXT__ -&gt; #666666 | __FRAME2_BTN_DIS__ -&gt; #171717 | __HORIZ_BTN_DIS__ -&gt; #252525 | __SCROLL_BTN_DIS__ -&gt; #0E0E0E | __SONGLIST_BTN_DIS__ -&gt; #252525 | __BTN_DIS_TEXT__ -&gt; #666666 | __TOOLTIP_BG__ -&gt; rgba(30, 30, 30, 230) | __TOOLTIP_TEXT__ -&gt; #FFFFFF
+[theme=&quot;light&quot;] | __MENU_BG__ -&gt; #F0F0F0 | __MENU_BORDER__ -&gt; 1px solid #A8A8A8 | __MENU_ITEM_BG__ -&gt; #F0F0F0 | __MENU_ITEM_SEL__ -&gt; #D8D8D8 | __MENU_ITEM_DIS__ -&gt; #999999 | __LINEEDIT_BG__ -&gt; #CCCCCC | __CHECK_BG__ -&gt; #C8C8C8 | __CHECK_HOVER__ -&gt; #BCBCBC | __CHECK_IMG__ -&gt; url(:/new/icons/Images/uncheck_black.png) | __CHECKED_IMG__ -&gt; url(:/new/icons/Images/check_black.png) | __FRAME_BG__ -&gt; #EAEAEA | __SEC_BG__ -&gt; #DDDDDD | __ACCENT_BG__ -&gt; #CCCCCC | __FRAME2_BTN__ -&gt; #DDDDDD | __FRAME2_BTN_H__ -&gt; #D0D0D0 | __FRAME2_BTN_P__ -&gt; #C2C2C2 | __HORIZ_BTN__ -&gt; #C8C8C8 | __HORIZ_BTN_H__ -&gt; #BCBCBC | __HORIZ_BTN_P__ -&gt; #ADADAD | __SCROLL_BTN__ -&gt; #EAEAEA | __SCROLL_BTN_H__ -&gt; #DDDDDD | __SCROLL_BTN_P__ -&gt; #CECECE | __SONGLIST_BTN__ -&gt; #C8C8C8 | __SONGLIST_BTN_H__ -&gt; #BCBCBC | __SONGLIST_BTN_P__ -&gt; #ADADAD | __TEXT_MAIN__ -&gt; #111111 | __TEXT_DIM__ -&gt; #444444 | __SETTINGS_BG__ -&gt; #D5D5D5 | __COMBO_BG__ -&gt; #C8C8C8 | __COMBO_ARROW__ -&gt; url(:/new/icons/Images/down_arrow_black.png) | __COMBO_ITEM_BG__ -&gt; #C8C8C8 | __COMBO_ITEM_SEL__ -&gt; #BCBCBC | __COMBO_TEXT__ -&gt; #111111 | __LINEEDIT_DIS__ -&gt; #DFDFDF | __LINEEDIT_DIS_TEXT__ -&gt; #888888 | __FRAME2_BTN_DIS__ -&gt; #E8E8E8 | __HORIZ_BTN_DIS__ -&gt; #E4E4E4 | __SCROLL_BTN_DIS__ -&gt; #F2F2F2 | __SONGLIST_BTN_DIS__ -&gt; #E4E4E4 | __BTN_DIS_TEXT__ -&gt; #888888 | __TOOLTIP_BG__ -&gt; rgba(230, 230, 230, 240) | __TOOLTIP_TEXT__ -&gt; #111111
+VARS_END
+*/
+/* ===================================================
+    GLOBAL RULES
+===================================================*/
+QWidget[hasBorder=&quot;true&quot;] #centralwidget{ border: 1px solid rgb(138, 138, 138); }
+QWidget[hasBorder=&quot;false&quot;] #centralwidget{ border: none; }
+#MainWindow { font-family: &quot;Calibri&quot;,&quot;Segoe UI&quot;, sans-serif; }
+
+QLabel, QPushButton, QLineEdit, QCheckBox, QMenu {
+    font-family: &quot;Calibri&quot;; font-size: 14px; 
+}
+
+#timeTooltip {
+	background-color: __TOOLTIP_BG__;
+	color: __TOOLTIP_TEXT__;
+	padding: 4px 6px;
+	border-radius: 4px;
+	font-size: 11px;
+}
+
+/* ==========================================
+   CIRCLE SHAPE (15px)
+   ========================================== */
+QWidget[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] #centralwidget {
+    border-radius: 15px;
+}
+
+QWidget[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] #closeButton, 
+QWidget[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] #frame_2 {
+    border-top-right-radius: 15px; 
+}
+
+QWidget[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] #frame {
+    border-top-left-radius: 15px; 
+}
+
+QWidget[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] #customTitle {
+    border-top-right-radius: 15px; 
+    border-top-left-radius: 15px; 
+}
+
+QWidget[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] #verticalFrame_3,
+QWidget[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] #volumeAndSlider {
+    border-bottom-right-radius: 15px; 
+    border-bottom-left-radius: 15px;
+}
+
+/* ==========================================
+   ROUNDED SHAPE (8px)
+   ========================================== */
+QWidget[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] #centralwidget {
+    border-radius: 8px;
+}
+
+QWidget[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] #closeButton, 
+QWidget[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] #frame_2 {
+    border-top-right-radius: 8px; 
+}
+
+QWidget[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] #frame {
+    border-top-left-radius: 8px; 
+}
+
+QWidget[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] #customTitle {
+    border-top-right-radius: 8px; 
+    border-top-left-radius: 8px; 
+}
+
+QWidget[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] #verticalFrame_3,
+QWidget[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] #volumeAndSlider {
+    border-bottom-right-radius: 8px; 
+    border-bottom-left-radius: 8px;
+}
+
+/* ==========================================
+   SOFT-ROUNDED SHAPE (4px)
+   ========================================== */
+QWidget[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] #centralwidget {
+    border-radius: 4px;
+}
+
+QWidget[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] #closeButton, 
+QWidget[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] #frame_2 {
+    border-top-right-radius: 4px; 
+}
+
+QWidget[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] #frame {
+    border-top-left-radius: 4px; 
+}
+
+QWidget[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] #customTitle {
+    border-top-right-radius: 4px; 
+    border-top-left-radius: 4px; 
+}
+
+QWidget[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] #verticalFrame_3,
+QWidget[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] #volumeAndSlider {
+    border-bottom-right-radius: 4px; 
+    border-bottom-left-radius: 4px;
+}
+
+QScrollArea, QGroupBox, QHBoxLayout, QWidget#scrollAreaWidgetContents { border: none; }
+
+QScrollBar::sub-line, QScrollBar::add-line { width: 0px; height: 0px; }
+QScrollBar::up-arrow, QScrollBar::down-arrow, QScrollBar::left-arrow, QScrollBar::right-arrow,
+QScrollBar::add-page, QScrollBar::sub-page { background: none; }
+
+/* ===================================================
+    CONTEXT MENU
+===================================================*/
+QMenu { background-color: __MENU_BG__; border: __MENU_BORDER__; }
+QMenu::item { background-color: __MENU_ITEM_BG__; color: __TEXT_MAIN__; padding: 5px 25px 5px 20px; }
+QMenu::item:selected { background-color: __MENU_ITEM_SEL__; color: __TEXT_MAIN__; }
+QMenu::item:disabled { color: __MENU_ITEM_DIS__; }
+
+/* ===================================================
+    CORE WIDGETS &amp; CONTAINERS
+===================================================*/
+QLineEdit { background-color: __LINEEDIT_BG__; color: __TEXT_MAIN__; border-radius: 4px; }
+QLabel { background-color: transparent; color: __TEXT_MAIN__; }
+
+QCheckBox { background-color: __CHECK_BG__; color: __TEXT_MAIN__; border: none; font-size: 14px; text-align: left;border-radius: 4px; }
+QCheckBox:hover { background-color: __CHECK_HOVER__; color: __TEXT_MAIN__; }
+QCheckBox::indicator { width: 20px; height: 20px; }
+#settingsScrollContent QCheckBox::indicator { width: 25px; height: 25px; }
+QCheckBox::indicator:unchecked { image: __CHECK_IMG__; }
+QCheckBox::indicator:checked { image: __CHECKED_IMG__; }
+
+#frame { background-color: __FRAME_BG__; border: none; color: __TEXT_MAIN__; }
+#frame QLabel { font-size: 16px;}
+
+#playlistGridScroll, #frame_2, #horizontalMain, #createPlaylistUI_2, #playlistCardGrid { 
+    background-color: __SEC_BG__; border: none; color: __TEXT_MAIN__; 
+}
+#verticalFrame_3 { background-color: __ACCENT_BG__; border: none; }
+
+#scrollArea, #playlistScroll, #playlistScroll &gt; QWidget &gt; QWidget { background-color: __FRAME_BG__; border: none; }
+#songsListScroll_1 &gt; QWidget &gt; QWidget, #scrollArea_2 &gt; QWidget &gt; QWidget, 
+#songPlaylistSelectScroll &gt; QWidget &gt; QWidget, #scrollArea_4 &gt; QWidget &gt; QWidget , #settingsScroll &gt; QWidget &gt; QWidget{ background-color: __SEC_BG__; border: none; }
+
+/* ===================================================
+    BUTTONS (CONTAINER SPECIFIC)
+===================================================*/
+#frame_2 QPushButton { text-align: left; padding: 10px; padding-left: 10px; background-color: __FRAME2_BTN__; color: __TEXT_MAIN__; border: none; }
+#frame_2 QPushButton:hover { background-color: __FRAME2_BTN_H__; }
+#frame_2 QPushButton:pressed { background-color: __FRAME2_BTN_P__; }
+
+#horizontalMain QPushButton { background-color: __HORIZ_BTN__; color: __TEXT_MAIN__; border: none; border-radius: 4px; }
+#horizontalMain QPushButton:hover { background-color: __HORIZ_BTN_H__; }
+#horizontalMain QPushButton:pressed { background-color: __HORIZ_BTN_P__; }
+
+
+QLineEdit:disabled { 
+    background-color: __LINEEDIT_DIS__; 
+    color: __LINEEDIT_DIS_TEXT__; 
+}
+
+#horizontalMain QPushButton:disabled { 
+    background-color: __HORIZ_BTN_DIS__; 
+    color: __BTN_DIS_TEXT__; 
+}
+
+#scrollArea QPushButton:disabled { 
+    background-color: __SCROLL_BTN_DIS__; 
+    color: __BTN_DIS_TEXT__; 
+}
+
+#songsListScroll QPushButton:disabled { 
+    background-color: __SONGLIST_BTN_DIS__; 
+    color: __BTN_DIS_TEXT__; 
+}
+
+
+/* ScrollArea Buttons - Background Matches ScrollArea exactly */
+#scrollArea QPushButton { 
+    text-align: left; padding: 10px; padding-left: 10px; 
+    background-color: __SCROLL_BTN__; color: __TEXT_MAIN__; border: none; 
+}
+#scrollArea QPushButton:hover { background-color: __SCROLL_BTN_H__; }
+#scrollArea QPushButton:pressed { background-color: __SCROLL_BTN_P__; }
+
+#songsListScroll QPushButton { 
+    text-align: left; padding: 10px; padding-left: 10px; 
+    background-color: __SONGLIST_BTN__; color: __TEXT_MAIN__; border: none; 
+}
+#songsListScroll QPushButton:hover { background-color: __SONGLIST_BTN_H__; }
+#songsListScroll QPushButton:pressed { background-color: __SONGLIST_BTN_P__; }
+
+/* ===================================================
+    SCROLLBAR &amp; SLIDERS
+===================================================*/
+QScrollBar:vertical { border: none; background: __SEC_BG__; width: 4px; margin: 6px 0 6px 0; }
+QScrollBar::handle:vertical { background-color: rgb(161, 161, 161); min-height: 30px; border-radius: 2px; }
+
+QSlider#audioSlider::groove:horizontal { background-color: black; border: 0px; height: 3px; border-radius: 2px; }
+QSlider#audioSlider::handle:horizontal { background-color: __TEXT_MAIN__; border: 2px solid __TEXT_MAIN__; width: 5px; height: 16px; margin-top: -5px; margin-bottom: -5px; border-radius: 2px; }
+QSlider#audioSlider::add-page:horizontal { background: rgb(148, 148, 148); }
+QSlider#audioSlider::sub-page:horizontal { background: __TEXT_MAIN__; }
+
+QSlider::groove:horizontal { background-color: black; border: 0px; height: 4px; }
+QSlider::sub-page:horizontal { background: __TEXT_MAIN__; }
+QSlider::add-page:horizontal { background: rgb(148, 148, 148); }
+QSlider::handle:horizontal { background-color: __ACCENT_BG__; border: 2px solid __TEXT_MAIN__; width: 10px; height: 10px; margin-top: -5px; margin-bottom: -5px; border-radius: 6px; }
+
+/* ===================================================
+    SETTINGS
+===================================================*/
+QWidget#settingsItemBackground { border: none; border-radius: 6px; background-color: __SETTINGS_BG__; padding: 3px; }
+QLabel#settingsInfoLabel { color: __TEXT_DIM__; }
+QLabel#settingsHeader { padding-left:4px; font-size: 20px; }
+
+
+ QComboBox {
+	font-family: &quot;Calibri&quot;; font-size: 14px; border-radius: 4px;
+	padding: 0px 10px; background-color: __COMBO_BG__; color: __TEXT_MAIN__; min-width: 6em;
+	min-height: 30px;
+}
+
+QComboBox:hover { background-color: __HORIZ_BTN_H__; }
+QComboBox::drop-down { subcontrol-origin: padding; subcontrol-position: top right; width: 25px; border-left: none; padding: 0px 0px;}
+QComboBox::down-arrow { image: __COMBO_ARROW__; width: 9px; height: 9px; } 
+
+QComboBox QAbstractItemView {
+    selection-background-color: transparent; background-color: __COMBO_ITEM_BG__; 
+    outline: none; 
+    border-radius: 0px;
+    border: __MENU_BORDER__ 1px; 
+	padding: 0px 0px;  
+}
+QComboBox QAbstractItemView::item { 
+    height: 30px; padding-left: 10px; color: __COMBO_TEXT__; 
+    border-radius: 0px; 
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px;  
+
+}
+QComboBox QAbstractItemView::item:selected { background-color: __COMBO_ITEM_SEL__; color: __COMBO_TEXT__; }
+
+
+QDialog, DeleteDialog, RenameDialog {
+    font-family: &quot;Calibri&quot;, &quot;Segoe UI&quot;, sans-serif;
+    border: 1px solid rgb(138, 138, 138);
+    background-color: __SEC_BG__;
+    color: __TEXT_MAIN__;
+}
+
+QDialog QPushButton, DeleteDialog QPushButton, RenameDialog QPushButton {
+    background-color: __HORIZ_BTN__;
+    color: __TEXT_MAIN__;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+}
+
+QDialog QPushButton:hover, DeleteDialog QPushButton:hover, RenameDialog QPushButton:hover {
+    background-color: __HORIZ_BTN_H__;
+}
+
+QDialog QPushButton:pressed, DeleteDialog QPushButton:pressed, RenameDialog QPushButton:pressed {
+    background-color: __HORIZ_BTN_P__;
+}
+
+QDialog[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;],
+DeleteDialog[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;],
+RenameDialog[borderShape=&quot;rounded&quot;][hasBorder=&quot;true&quot;] {
+    border-radius: 8px;
+}
+
+QDialog[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;],
+DeleteDialog[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;],
+RenameDialog[borderShape=&quot;soft-rounded&quot;][hasBorder=&quot;true&quot;] {
+    border-radius: 4px;
+}
+
+QDialog[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;],
+DeleteDialog[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;],
+RenameDialog[borderShape=&quot;circle&quot;][hasBorder=&quot;true&quot;] {
+    border-radius: 15px;
+}</string>
+  </property>
+  <property name="theme" stdset="0">
+   <string>dark</string>
+  </property>
+  <property name="hasBorder" stdset="0">
+   <bool>true</bool>
+  </property>
+  <property name="borderShape" stdset="0">
+   <string>circle</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="mouseTracking">
+    <bool>true</bool>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::NoFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <layout class="QGridLayout" name="gridLayout">
+    <property name="leftMargin">
+     <number>1</number>
+    </property>
+    <property name="topMargin">
+     <number>1</number>
+    </property>
+    <property name="rightMargin">
+     <number>1</number>
+    </property>
+    <property name="bottomMargin">
+     <number>1</number>
+    </property>
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <item row="0" column="0">
+     <widget class="QFrame" name="frame_3">
+      <property name="frameShape">
+       <enum>QFrame::Shape::NoFrame</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_3" stretch="1,1,1">
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <item>
+        <widget class="CustomTitleBarWidget" name="customTitle">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>25</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>25</height>
+          </size>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout_5" stretch="3,17">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QFrame" name="frame">
+            <property name="minimumSize">
+             <size>
+              <width>200</width>
+              <height>25</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>600</width>
+              <height>25</height>
+             </size>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::Shape::NoFrame</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout_6">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="label">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>16777215</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="font">
+                <font>
+                 <family>Calibri</family>
+                 <pointsize>-1</pointsize>
+                </font>
+               </property>
+               <property name="text">
+                <string>  Arialoom Remixed</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="frame_2">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>25</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>16777215</width>
+              <height>25</height>
+             </size>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout_7">
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <spacer name="horizontalSpacer">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="minimizeButton">
+               <property name="minimumSize">
+                <size>
+                 <width>40</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>40</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{
+	text-align: center;
+}
+
+[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/minimize_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/minimize_black.png);
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="iconSize">
+                <size>
+                 <width>16</width>
+                 <height>12</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="maxButton">
+               <property name="minimumSize">
+                <size>
+                 <width>40</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>40</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{
+	text-align: center;
+}
+
+[theme=&quot;dark&quot;] QPushButton[is_maxed=&quot;false&quot;] {
+    qproperty-icon: url(:/new/icons/Images/maximize_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[is_maxed=&quot;false&quot;] {
+    qproperty-icon: url(:/new/icons/Images/maximize_black.png);
+}
+
+[theme=&quot;dark&quot;] QPushButton[is_maxed=&quot;true&quot;] {
+    qproperty-icon: url(:/new/icons/Images/restore_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[is_maxed=&quot;true&quot;] {
+    qproperty-icon: url(:/new/icons/Images/restore_black.png);
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="iconSize">
+                <size>
+                 <width>12</width>
+                 <height>12</height>
+                </size>
+               </property>
+               <property name="is_maxed" stdset="0">
+                <bool>false</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="closeButton">
+               <property name="minimumSize">
+                <size>
+                 <width>40</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>40</width>
+                 <height>25</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{
+	text-align: center;
+}
+
+[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/close_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/close_black.png);
+}</string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="iconSize">
+                <size>
+                 <width>12</width>
+                 <height>12</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QWidget" name="horizontalMain" native="true">
+         <property name="styleSheet">
+          <string notr="true">border:none;</string>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout_2" stretch="3,17,17,17,17,17">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QScrollArea" name="scrollArea">
+            <property name="minimumSize">
+             <size>
+              <width>200</width>
+              <height>0</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>600</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="palette">
+             <palette>
+              <active>
+               <colorrole role="Button">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Text">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>255</red>
+                  <green>255</green>
+                  <blue>255</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Base">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Window">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="AlternateBase">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>64</red>
+                  <green>64</green>
+                  <blue>64</blue>
+                 </color>
+                </brush>
+               </colorrole>
+              </active>
+              <inactive>
+               <colorrole role="Button">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Text">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>255</red>
+                  <green>255</green>
+                  <blue>255</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Base">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Window">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="AlternateBase">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>64</red>
+                  <green>64</green>
+                  <blue>64</blue>
+                 </color>
+                </brush>
+               </colorrole>
+              </inactive>
+              <disabled>
+               <colorrole role="Button">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Base">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="Window">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>0</red>
+                  <green>0</green>
+                  <blue>0</blue>
+                 </color>
+                </brush>
+               </colorrole>
+               <colorrole role="AlternateBase">
+                <brush brushstyle="SolidPattern">
+                 <color alpha="255">
+                  <red>64</red>
+                  <green>64</green>
+                  <blue>64</blue>
+                 </color>
+                </brush>
+               </colorrole>
+              </disabled>
+             </palette>
+            </property>
+            <property name="autoFillBackground">
+             <bool>false</bool>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="horizontalScrollBarPolicy">
+             <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
+            </property>
+            <property name="widgetResizable">
+             <bool>true</bool>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+            <widget class="QWidget" name="scrollAreaWidgetContents">
+             <property name="geometry">
+              <rect>
+               <x>0</x>
+               <y>0</y>
+               <width>200</width>
+               <height>478</height>
+              </rect>
+             </property>
+             <property name="palette">
+              <palette>
+               <active>
+                <colorrole role="Button">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+                <colorrole role="Base">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+                <colorrole role="Window">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+               </active>
+               <inactive>
+                <colorrole role="Button">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+                <colorrole role="Base">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+                <colorrole role="Window">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+               </inactive>
+               <disabled>
+                <colorrole role="Button">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+                <colorrole role="Base">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+                <colorrole role="Window">
+                 <brush brushstyle="SolidPattern">
+                  <color alpha="255">
+                   <red>34</red>
+                   <green>34</green>
+                   <blue>34</blue>
+                  </color>
+                 </brush>
+                </colorrole>
+               </disabled>
+              </palette>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">border:none;</string>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout">
+              <property name="spacing">
+               <number>0</number>
+              </property>
+              <property name="leftMargin">
+               <number>5</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>5</number>
+              </property>
+              <property name="bottomMargin">
+               <number>3</number>
+              </property>
+              <item>
+               <widget class="QPushButton" name="importButton">
+                <property name="styleSheet">
+                 <string notr="true">[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/import_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/import_black.png);
+}</string>
+                </property>
+                <property name="text">
+                 <string>Import From File</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="youtubeDownloadButton">
+                <property name="styleSheet">
+                 <string notr="true">[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/youtube_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/youtube_black.png);
+}</string>
+                </property>
+                <property name="text">
+                 <string>Youtube Download</string>
+                </property>
+                <property name="iconSize">
+                 <size>
+                  <width>16</width>
+                  <height>16</height>
+                 </size>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="musicLibButton">
+                <property name="maximumSize">
+                 <size>
+                  <width>16777213</width>
+                  <height>16777215</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/library_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/library_black.png);
+}</string>
+                </property>
+                <property name="text">
+                 <string>Music Library</string>
+                </property>
+                <property name="iconSize">
+                 <size>
+                  <width>16</width>
+                  <height>16</height>
+                 </size>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QGroupBox" name="groupBox">
+                <property name="title">
+                 <string/>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignmentFlag::AlignCenter</set>
+                </property>
+                <layout class="QHBoxLayout" name="horizontalLayout" stretch="12,0">
+                 <property name="spacing">
+                  <number>0</number>
+                 </property>
+                 <property name="sizeConstraint">
+                  <enum>QLayout::SizeConstraint::SetDefaultConstraint</enum>
+                 </property>
+                 <property name="leftMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>0</number>
+                 </property>
+                 <item>
+                  <widget class="QPushButton" name="playlistGridButton">
+                   <property name="styleSheet">
+                    <string notr="true">[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/playlist_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/playlist_black.png);
+}</string>
+                   </property>
+                   <property name="text">
+                    <string>My Playlists</string>
+                   </property>
+                   <property name="iconSize">
+                    <size>
+                     <width>16</width>
+                     <height>16</height>
+                    </size>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="playlistScrollButton">
+                   <property name="minimumSize">
+                    <size>
+                     <width>40</width>
+                     <height>40</height>
+                    </size>
+                   </property>
+                   <property name="maximumSize">
+                    <size>
+                     <width>40</width>
+                     <height>40</height>
+                    </size>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QPushButton{
+	text-align: center;
+}
+
+[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/expand_white.png);
+}
+
+[theme=&quot;dark&quot;] QPushButton[rotated=&quot;true&quot;] {
+    qproperty-icon: url(:/new/icons/Images/expand_rotated_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/expand_black.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[rotated=&quot;true&quot;] {
+    qproperty-icon: url(:/new/icons/Images/expand_rotated_black.png);
+}
+
+</string>
+                   </property>
+                   <property name="text">
+                    <string notr="true"/>
+                   </property>
+                   <property name="iconSize">
+                    <size>
+                     <width>12</width>
+                     <height>12</height>
+                    </size>
+                   </property>
+                   <property name="checkable">
+                    <bool>true</bool>
+                   </property>
+                   <property name="rotated" stdset="0">
+                    <bool>false</bool>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QScrollArea" name="playlistScroll">
+                <property name="enabled">
+                 <bool>true</bool>
+                </property>
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
+                </property>
+                <property name="verticalScrollBarPolicy">
+                 <enum>Qt::ScrollBarPolicy::ScrollBarAsNeeded</enum>
+                </property>
+                <property name="horizontalScrollBarPolicy">
+                 <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
+                </property>
+                <property name="widgetResizable">
+                 <bool>true</bool>
+                </property>
+                <widget class="QWidget" name="playlistScrollLayout">
+                 <property name="geometry">
+                  <rect>
+                   <x>0</x>
+                   <y>0</y>
+                   <width>190</width>
+                   <height>142</height>
+                  </rect>
+                 </property>
+                 <layout class="QVBoxLayout" name="verticalLayout_5">
+                  <item>
+                   <widget class="QPushButton" name="pushButton_2">
+                    <property name="text">
+                     <string>PushButton</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <spacer name="verticalSpacer">
+                    <property name="orientation">
+                     <enum>Qt::Orientation::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                     <size>
+                      <width>20</width>
+                      <height>40</height>
+                     </size>
+                    </property>
+                   </spacer>
+                  </item>
+                 </layout>
+                </widget>
+               </widget>
+              </item>
+              <item>
+               <spacer name="scrollInvSpacer">
+                <property name="orientation">
+                 <enum>Qt::Orientation::Vertical</enum>
+                </property>
+                <property name="sizeType">
+                 <enum>QSizePolicy::Policy::Expanding</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>40</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QPushButton" name="settingsButton">
+                <property name="styleSheet">
+                 <string notr="true">[theme=&quot;dark&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/settings_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    qproperty-icon: url(:/new/icons/Images/settings_black.png);
+}</string>
+                </property>
+                <property name="text">
+                 <string>Settings</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="songsList" native="true">
+            <layout class="QHBoxLayout" name="horizontalLayout_20">
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_16">
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <item>
+                <widget class="QWidget" name="widget" native="true">
+                 <layout class="QVBoxLayout" name="verticalLayout_11">
+                  <property name="bottomMargin">
+                   <number>3</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="playlistNameLabel">
+                    <property name="text">
+                     <string>Tracks</string>
+                    </property>
+                    <property name="indent">
+                     <number>0</number>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QWidget" name="widget_8" native="true">
+                    <property name="minimumSize">
+                     <size>
+                      <width>0</width>
+                      <height>30</height>
+                     </size>
+                    </property>
+                    <property name="maximumSize">
+                     <size>
+                      <width>16777215</width>
+                      <height>30</height>
+                     </size>
+                    </property>
+                    <layout class="QHBoxLayout" name="horizontalLayout_19">
+                     <property name="spacing">
+                      <number>20</number>
+                     </property>
+                     <property name="leftMargin">
+                      <number>0</number>
+                     </property>
+                     <property name="topMargin">
+                      <number>0</number>
+                     </property>
+                     <property name="rightMargin">
+                      <number>0</number>
+                     </property>
+                     <property name="bottomMargin">
+                      <number>0</number>
+                     </property>
+                     <item>
+                      <widget class="QLineEdit" name="trackSearchLine">
+                       <property name="minimumSize">
+                        <size>
+                         <width>0</width>
+                         <height>30</height>
+                        </size>
+                       </property>
+                       <property name="autoFillBackground">
+                        <bool>false</bool>
+                       </property>
+                       <property name="clearButtonEnabled">
+                        <bool>false</bool>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <widget class="QComboBox" name="sortingMethodComboBox">
+                       <property name="minimumSize">
+                        <size>
+                         <width>122</width>
+                         <height>30</height>
+                        </size>
+                       </property>
+                       <property name="maximumSize">
+                        <size>
+                         <width>80</width>
+                         <height>16777215</height>
+                        </size>
+                       </property>
+                       <property name="sizeIncrement">
+                        <size>
+                         <width>0</width>
+                         <height>0</height>
+                        </size>
+                       </property>
+                       <property name="baseSize">
+                        <size>
+                         <width>0</width>
+                         <height>0</height>
+                        </size>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <widget class="QScrollArea" name="songsListScroll_1">
+                 <property name="widgetResizable">
+                  <bool>true</bool>
+                 </property>
+                 <widget class="QWidget" name="songsListScroll">
+                  <property name="geometry">
+                   <rect>
+                    <x>0</x>
+                    <y>0</y>
+                    <width>183</width>
+                    <height>404</height>
+                   </rect>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_7">
+                   <item>
+                    <widget class="QPushButton" name="pushButton">
+                     <property name="text">
+                      <string>PushButton</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_12">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeType">
+                <enum>QSizePolicy::Policy::Fixed</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>3</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="settingsTab" native="true">
+            <property name="enabled">
+             <bool>true</bool>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_13">
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QScrollArea" name="settingsScroll">
+               <property name="horizontalScrollBarPolicy">
+                <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
+               </property>
+               <property name="sizeAdjustPolicy">
+                <enum>QAbstractScrollArea::SizeAdjustPolicy::AdjustToContents</enum>
+               </property>
+               <property name="widgetResizable">
+                <bool>true</bool>
+               </property>
+               <widget class="QWidget" name="settingsScrollContent">
+                <property name="geometry">
+                 <rect>
+                  <x>0</x>
+                  <y>0</y>
+                  <width>92</width>
+                  <height>478</height>
+                 </rect>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_14">
+                 <property name="spacing">
+                  <number>10</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>9</number>
+                 </property>
+                </layout>
+               </widget>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QScrollArea" name="playlistGridScroll">
+            <property name="enabled">
+             <bool>true</bool>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">border:none;</string>
+            </property>
+            <property name="verticalScrollBarPolicy">
+             <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
+            </property>
+            <property name="horizontalScrollBarPolicy">
+             <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
+            </property>
+            <property name="widgetResizable">
+             <bool>true</bool>
+            </property>
+            <widget class="QWidget" name="playlistMenu">
+             <property name="geometry">
+              <rect>
+               <x>0</x>
+               <y>0</y>
+               <width>189</width>
+               <height>478</height>
+              </rect>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_6">
+              <property name="leftMargin">
+               <number>18</number>
+              </property>
+              <property name="rightMargin">
+               <number>18</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="label_5">
+                <property name="text">
+                 <string>Playlists:</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QWidget" name="widget_5" native="true">
+                <property name="minimumSize">
+                 <size>
+                  <width>0</width>
+                  <height>30</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>16777215</width>
+                  <height>30</height>
+                 </size>
+                </property>
+                <layout class="QHBoxLayout" name="horizontalLayout_12">
+                 <property name="spacing">
+                  <number>20</number>
+                 </property>
+                 <property name="leftMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>0</number>
+                 </property>
+                 <item>
+                  <widget class="QLineEdit" name="playlistGridSearchLine">
+                   <property name="minimumSize">
+                    <size>
+                     <width>0</width>
+                     <height>30</height>
+                    </size>
+                   </property>
+                   <property name="autoFillBackground">
+                    <bool>false</bool>
+                   </property>
+                   <property name="clearButtonEnabled">
+                    <bool>false</bool>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="createPlaylistMenuButton">
+                   <property name="minimumSize">
+                    <size>
+                     <width>110</width>
+                     <height>30</height>
+                    </size>
+                   </property>
+                   <property name="maximumSize">
+                    <size>
+                     <width>110</width>
+                     <height>30</height>
+                    </size>
+                   </property>
+                   <property name="baseSize">
+                    <size>
+                     <width>33</width>
+                     <height>50</height>
+                    </size>
+                   </property>
+                   <property name="font">
+                    <font>
+                     <family>Calibri</family>
+                     <pointsize>-1</pointsize>
+                    </font>
+                   </property>
+                   <property name="text">
+                    <string>New Playlist</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QWidget" name="playlistCardWrap" native="true">
+                <layout class="QHBoxLayout" name="horizontalLayout_18">
+                 <property name="spacing">
+                  <number>0</number>
+                 </property>
+                 <property name="leftMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>14</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>0</number>
+                 </property>
+                 <item>
+                  <widget class="QListView" name="playlistCardGrid">
+                   <property name="itemAlignment">
+                    <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="createPlaylistUI_2" native="true">
+            <property name="styleSheet">
+             <string notr="true">border:none;</string>
+            </property>
+            <layout class="QVBoxLayout" name="createPlaylistUI">
+             <property name="spacing">
+              <number>6</number>
+             </property>
+             <property name="leftMargin">
+              <number>18</number>
+             </property>
+             <property name="rightMargin">
+              <number>18</number>
+             </property>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_14">
+               <item>
+                <widget class="QLabel" name="label_2">
+                 <property name="maximumSize">
+                  <size>
+                   <width>40</width>
+                   <height>16777215</height>
+                  </size>
+                 </property>
+                 <property name="text">
+                  <string>Name:</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="errorLabelPlaylist">
+                 <property name="styleSheet">
+                  <string notr="true">color:red</string>
+                 </property>
+                 <property name="text">
+                  <string/>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="playlistNameLine">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>30</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QScrollArea" name="songPlaylistSelectScroll">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="verticalScrollBarPolicy">
+                <enum>Qt::ScrollBarPolicy::ScrollBarAsNeeded</enum>
+               </property>
+               <property name="widgetResizable">
+                <bool>true</bool>
+               </property>
+               <widget class="QWidget" name="songPlaylistSelectScrollLayout">
+                <property name="geometry">
+                 <rect>
+                  <x>0</x>
+                  <y>0</y>
+                  <width>242</width>
+                  <height>360</height>
+                 </rect>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_8">
+                 <property name="spacing">
+                  <number>0</number>
+                 </property>
+                 <property name="leftMargin">
+                  <number>0</number>
+                 </property>
+                 <item>
+                  <widget class="QCheckBox" name="checkBox">
+                   <property name="styleSheet">
+                    <string notr="true"/>
+                   </property>
+                   <property name="text">
+                    <string>CheckBox</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_13">
+               <property name="spacing">
+                <number>20</number>
+               </property>
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <item>
+                <widget class="QPushButton" name="createPlaylistButton">
+                 <property name="minimumSize">
+                  <size>
+                   <width>100</width>
+                   <height>30</height>
+                  </size>
+                 </property>
+                 <property name="maximumSize">
+                  <size>
+                   <width>100</width>
+                   <height>16777215</height>
+                  </size>
+                 </property>
+                 <property name="text">
+                  <string>Create</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="cancelPlaylistCreationButton">
+                 <property name="minimumSize">
+                  <size>
+                   <width>100</width>
+                   <height>30</height>
+                  </size>
+                 </property>
+                 <property name="maximumSize">
+                  <size>
+                   <width>100</width>
+                   <height>16777215</height>
+                  </size>
+                 </property>
+                 <property name="text">
+                  <string>Cancel</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="horizontalSpacer_7">
+                 <property name="orientation">
+                  <enum>Qt::Orientation::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="youtubeDownloader" native="true">
+            <layout class="QVBoxLayout" name="verticalLayout_10">
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QWidget" name="widget_6" native="true">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>200</height>
+                </size>
+               </property>
+               <layout class="QVBoxLayout" name="verticalLayout_9">
+                <property name="spacing">
+                 <number>10</number>
+                </property>
+                <property name="topMargin">
+                 <number>3</number>
+                </property>
+                <property name="rightMargin">
+                 <number>9</number>
+                </property>
+                <item>
+                 <widget class="QLabel" name="label_3">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>10</height>
+                   </size>
+                  </property>
+                  <property name="text">
+                   <string>Video or Playlist Link:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLineEdit" name="youtubeLinkLine">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QWidget" name="downloadButtonHorizontal" native="true">
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>100</height>
+                   </size>
+                  </property>
+                  <layout class="QHBoxLayout" name="horizontalLayout_15">
+                   <property name="leftMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="topMargin">
+                    <number>9</number>
+                   </property>
+                   <item>
+                    <widget class="QPushButton" name="addToQueueButton">
+                     <property name="minimumSize">
+                      <size>
+                       <width>80</width>
+                       <height>40</height>
+                      </size>
+                     </property>
+                     <property name="text">
+                      <string>Download</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <spacer name="horizontalSpacer_5">
+                     <property name="orientation">
+                      <enum>Qt::Orientation::Horizontal</enum>
+                     </property>
+                     <property name="sizeHint" stdset="0">
+                      <size>
+                       <width>40</width>
+                       <height>20</height>
+                      </size>
+                     </property>
+                    </spacer>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QScrollArea" name="scrollArea_4">
+                  <property name="widgetResizable">
+                   <bool>true</bool>
+                  </property>
+                  <widget class="QWidget" name="scrollAreaWidgetContents_4">
+                   <property name="geometry">
+                    <rect>
+                     <x>0</x>
+                     <y>0</y>
+                     <width>143</width>
+                     <height>284</height>
+                    </rect>
+                   </property>
+                   <layout class="QVBoxLayout" name="verticalLayout_12">
+                    <property name="topMargin">
+                     <number>0</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="errorLabelDownloader">
+                      <property name="focusPolicy">
+                       <enum>Qt::FocusPolicy::NoFocus</enum>
+                      </property>
+                      <property name="text">
+                       <string/>
+                      </property>
+                      <property name="alignment">
+                       <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QWidget" name="horizontalWidget" native="true">
+                      <property name="maximumSize">
+                       <size>
+                        <width>16777215</width>
+                        <height>70</height>
+                       </size>
+                      </property>
+                      <layout class="QHBoxLayout" name="horizontalLayout_16">
+                       <property name="leftMargin">
+                        <number>0</number>
+                       </property>
+                       <item>
+                        <widget class="QPushButton" name="copyErrorButton">
+                         <property name="minimumSize">
+                          <size>
+                           <width>110</width>
+                           <height>30</height>
+                          </size>
+                         </property>
+                         <property name="text">
+                          <string>Copy to Clipboard</string>
+                         </property>
+                        </widget>
+                       </item>
+                       <item>
+                        <spacer name="horizontalSpacer_6">
+                         <property name="orientation">
+                          <enum>Qt::Orientation::Horizontal</enum>
+                         </property>
+                         <property name="sizeHint" stdset="0">
+                          <size>
+                           <width>40</width>
+                           <height>20</height>
+                          </size>
+                         </property>
+                        </spacer>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="horizontalSpacer_4">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="verticalFrame_3">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>75</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>100</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_4">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>9</number>
+          </property>
+          <item>
+           <widget class="QWidget" name="playbackButtonsWidget" native="true">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>30</height>
+             </size>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout_8" stretch="1,1,1">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QWidget" name="songNameWidget" native="true">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Ignored" vsizetype="Preferred">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>16777215</width>
+                 <height>16777215</height>
+                </size>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_11">
+                <property name="leftMargin">
+                 <number>15</number>
+                </property>
+                <item>
+                 <widget class="QWidget" name="songName" native="true">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>16777215</width>
+                    <height>50</height>
+                   </size>
+                  </property>
+                  <layout class="QVBoxLayout" name="verticalLayout_2">
+                   <property name="spacing">
+                    <number>0</number>
+                   </property>
+                   <property name="leftMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="topMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="rightMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="bottomMargin">
+                    <number>4</number>
+                   </property>
+                   <item>
+                    <widget class="QLabel" name="playlistNameLabelBottom">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="sizePolicy">
+                      <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                       <horstretch>0</horstretch>
+                       <verstretch>0</verstretch>
+                      </sizepolicy>
+                     </property>
+                     <property name="minimumSize">
+                      <size>
+                       <width>0</width>
+                       <height>16</height>
+                      </size>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>Calibri</family>
+                       <pointsize>-1</pointsize>
+                       <bold>true</bold>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string/>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="songNameLabelBottom">
+                     <property name="sizePolicy">
+                      <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                       <horstretch>0</horstretch>
+                       <verstretch>0</verstretch>
+                      </sizepolicy>
+                     </property>
+                     <property name="minimumSize">
+                      <size>
+                       <width>0</width>
+                       <height>16</height>
+                      </size>
+                     </property>
+                     <property name="font">
+                      <font>
+                       <family>Calibri</family>
+                       <pointsize>-1</pointsize>
+                       <italic>false</italic>
+                       <bold>false</bold>
+                       <underline>false</underline>
+                       <strikeout>false</strikeout>
+                       <kerning>true</kerning>
+                      </font>
+                     </property>
+                     <property name="text">
+                      <string/>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+                     </property>
+                     <property name="wordWrap">
+                      <bool>false</bool>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="widget_3" native="true">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>250</width>
+                 <height>16777215</height>
+                </size>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_9">
+                <property name="spacing">
+                 <number>10</number>
+                </property>
+                <property name="leftMargin">
+                 <number>0</number>
+                </property>
+                <property name="topMargin">
+                 <number>11</number>
+                </property>
+                <property name="rightMargin">
+                 <number>0</number>
+                </property>
+                <property name="bottomMargin">
+                 <number>0</number>
+                </property>
+                <item>
+                 <spacer name="horizontalSpacer_9">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="mixButton">
+                  <property name="minimumSize">
+                   <size>
+                    <width>26</width>
+                    <height>26</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: rgba(0,0,0,0);
+    border: 0px solid white;
+}
+
+[theme=&quot;dark&quot;] QPushButton[do_shuffle=&quot;false&quot;] {
+    image: url(:/new/icons/Images/no_shuffle_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[do_shuffle=&quot;false&quot;] {
+   image: url(:/new/icons/Images/no_shuffle_black.png);
+}
+
+[theme=&quot;dark&quot;] QPushButton[do_shuffle=&quot;true&quot;] {
+    image: url(:/new/icons/Images/shuffle_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[do_shuffle=&quot;true&quot;] {
+    image: url(:/new/icons/Images/shuffle_black.png);
+}
+
+</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>16</width>
+                    <height>16</height>
+                   </size>
+                  </property>
+                  <property name="do_shuffle" stdset="0">
+                   <bool>false</bool>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="previousButton">
+                  <property name="enabled">
+                   <bool>false</bool>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>30</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: rgba(0,0,0,0);
+    border: 0px solid white;
+}
+
+[theme=&quot;dark&quot;] QPushButton {
+    image: url(:/new/icons/Images/previous_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    image: url(:/new/icons/Images/previous_black.png);
+}</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="playButton">
+                  <property name="minimumSize">
+                   <size>
+                    <width>45</width>
+                    <height>45</height>
+                   </size>
+                  </property>
+                  <property name="font">
+                   <font>
+                    <family>Calibri</family>
+                    <pointsize>-1</pointsize>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: rgba(0,0,0,0);
+    border: 0px solid white;
+}
+
+[theme=&quot;dark&quot;] QPushButton[is_paused=&quot;false&quot;] {
+    image: url(:/new/icons/Images/pause_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[is_paused=&quot;false&quot;] {
+   image: url(:/new/icons/Images/pause_black.png);
+}
+
+[theme=&quot;dark&quot;] QPushButton[is_paused=&quot;true&quot;] {
+    image: url(:/new/icons/Images/play_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[is_paused=&quot;true&quot;] {
+    image: url(:/new/icons/Images/play_black.png);
+}
+
+</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>16</width>
+                    <height>16</height>
+                   </size>
+                  </property>
+                  <property name="is_paused" stdset="0">
+                   <bool>false</bool>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="nextButton">
+                  <property name="enabled">
+                   <bool>false</bool>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>30</width>
+                    <height>30</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: rgba(0,0,0,0);
+    border: 0px solid white;
+}
+
+[theme=&quot;dark&quot;] QPushButton {
+    image: url(:/new/icons/Images/next_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    image: url(:/new/icons/Images/next_black.png);
+}</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="repeatButton">
+                  <property name="minimumSize">
+                   <size>
+                    <width>25</width>
+                    <height>25</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">QPushButton {
+    background-color: rgba(0,0,0,0);
+    border: 0px solid white;
+}
+
+[theme=&quot;dark&quot;] QPushButton[mode=&quot;no_repeat&quot;] {
+    image: url(:/new/icons/Images/no_loop_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[mode=&quot;no_repeat&quot;] {
+   image: url(:/new/icons/Images/no_loop_black.png);
+}
+
+[theme=&quot;dark&quot;] QPushButton[mode=&quot;repeat_song&quot;] {
+    image: url(:/new/icons/Images/repeat_song_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[mode=&quot;repeat_song&quot;] {
+    image: url(:/new/icons/Images/repeat_song_black.png);
+}
+
+[theme=&quot;dark&quot;] QPushButton[mode=&quot;repeat_list&quot;] {
+    image: url(:/new/icons/Images/repeat_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[mode=&quot;repeat_list&quot;] {
+    image: url(:/new/icons/Images/repeat_black.png);
+}
+
+</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="mode" stdset="0">
+                   <string>no_repeat</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="horizontalSpacer_8">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="rightSideExpander" native="true">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+                 <horstretch>0</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>16777215</width>
+                 <height>16777215</height>
+                </size>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_10">
+                <item>
+                 <spacer name="horizontalSpacer_2">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+            <zorder>songNameWidget</zorder>
+            <zorder>rightSideExpander</zorder>
+            <zorder>widget_3</zorder>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="volumeAndSlider" native="true">
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>24</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>16777215</width>
+              <height>30</height>
+             </size>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout_4">
+             <property name="spacing">
+              <number>15</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>5</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QWidget" name="widget_4" native="true">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_3">
+                <property name="spacing">
+                 <number>0</number>
+                </property>
+                <property name="leftMargin">
+                 <number>0</number>
+                </property>
+                <property name="topMargin">
+                 <number>0</number>
+                </property>
+                <property name="rightMargin">
+                 <number>0</number>
+                </property>
+                <property name="bottomMargin">
+                 <number>0</number>
+                </property>
+                <item>
+                 <widget class="QLabel" name="currentTimeLabel">
+                  <property name="text">
+                   <string>00:00:00</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="label_4">
+                  <property name="text">
+                   <string>/</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="DurationLabel">
+                  <property name="text">
+                   <string>00:00:00</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSlider" name="songSlider">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>30</height>
+                </size>
+               </property>
+               <property name="maximum">
+                <number>3600</number>
+               </property>
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QWidget" name="widget_7" native="true">
+               <property name="minimumSize">
+                <size>
+                 <width>150</width>
+                 <height>24</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>150</width>
+                 <height>16777215</height>
+                </size>
+               </property>
+               <property name="layoutDirection">
+                <enum>Qt::LayoutDirection::LeftToRight</enum>
+               </property>
+               <layout class="QHBoxLayout" name="horizontalLayout_17">
+                <property name="topMargin">
+                 <number>0</number>
+                </property>
+                <property name="bottomMargin">
+                 <number>0</number>
+                </property>
+                <item>
+                 <widget class="QPushButton" name="muteButton">
+                  <property name="minimumSize">
+                   <size>
+                    <width>24</width>
+                    <height>24</height>
+                   </size>
+                  </property>
+                  <property name="maximumSize">
+                   <size>
+                    <width>24</width>
+                    <height>24</height>
+                   </size>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">
+QPushButton {
+    background-color: rgba(0,0,0,0);
+    border: 0px solid white;
+}
+
+[theme=&quot;dark&quot;] QPushButton[muted=&quot;false&quot;] {
+    image: url(:/new/icons/Images/unmute_white.png);
+}
+
+[theme=&quot;dark&quot;] QPushButton[muted=&quot;true&quot;] {
+    image: url(:/new/icons/Images/mute_white.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[muted=&quot;false&quot;] {
+    image: url(:/new/icons/Images/unmute_black.png);
+}
+
+[theme=&quot;light&quot;] QPushButton[muted=&quot;true&quot;] {
+    image: url(:/new/icons/Images/mute_black.png);
+}</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="muted" stdset="0">
+                   <bool>false</bool>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSlider" name="audioSlider">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>24</height>
+                   </size>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                  <property name="value">
+                   <number>50</number>
+                  </property>
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+            <zorder>songSlider</zorder>
+            <zorder>widget_4</zorder>
+            <zorder>widget_7</zorder>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>CustomTitleBarWidget</class>
+   <extends>QFrame</extends>
+   <header location="global">customtitlebar.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources>
+  <include location="resources.qrc"/>
+ </resources>
+ <connections/>
+</ui>

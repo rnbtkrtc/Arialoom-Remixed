@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DeleteDialog</class>
+ <widget class="QDialog" name="DeleteDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>409</width>
+    <height>162</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#DeleteDialog {
+    font-family: &quot;Calibri&quot;,&quot;Segoe UI&quot;, sans-serif;
+}
+
+QDialog[theme=&quot;dark&quot;]   { 
+	border:1px solid rgb(138, 138, 138);
+    background-color: #121212; 
+    color: white; 
+}
+
+[theme=&quot;dark&quot;]  QLineEdit {
+    background-color: #353535;
+	color: white;
+	border: none;
+    padding: 4px;
+}
+
+[theme=&quot;dark&quot;] QPushButton {
+    text-align: center; 
+    padding: 10px; 
+    padding-left: 10px; 
+    background-color: #303030; 
+    color: #EEEEEE; 
+    border: none;
+    font-family: &quot;Calibri&quot;;
+    font-size: 14px;
+}
+
+[theme=&quot;dark&quot;] QPushButton:hover {
+    background-color: #404040; 
+    color: #FFFFFF;
+}
+
+
+[theme=&quot;dark&quot;] QLabel{
+	color:white;
+	font-family: &quot;Calibri&quot;;
+    font-size: 14px;
+}
+
+[theme=&quot;dark&quot;] QPushButton:pressed {
+    background-color: #505050; 
+}
+
+/* ===================================================
+    DELETE DIALOG (Light Mode)
+===================================================*/
+
+QDialog[theme=&quot;light&quot;] { 
+    border: 1px solid #B0B0B0; 
+    background-color: #F5F5F5; 
+    color: black; 
+}
+
+[theme=&quot;light&quot;] QLineEdit {
+    background-color: #DCDCDC; 
+    color: black;
+	border: none;
+    padding: 4px;
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    text-align: center; 
+    padding: 10px; 
+    background-color: #D0D0D0; 
+    color: black; 
+    border: none;
+    font-family: &quot;Calibri&quot;;
+    font-size: 14px;
+}
+
+[theme=&quot;light&quot;] QPushButton:hover {
+    background-color: #C0C0C0; 
+    color: black;
+}
+
+[theme=&quot;light&quot;] QPushButton:pressed {
+    background-color: #A0A0A0; 
+}
+
+[theme=&quot;light&quot;] QLabel {
+    color: black;
+    font-family: &quot;Calibri&quot;;
+    font-size: 14px;
+}</string>
+  </property>
+  <property name="theme" stdset="0">
+   <string>light</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="label">
+     <property name="text">
+      <string>Deleting this track will remove it from every playlist.  Are you sure you
+want to continue?</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="widget" native="true">
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <property name="leftMargin">
+       <number>0</number>
+      </property>
+      <property name="rightMargin">
+       <number>0</number>
+      </property>
+      <item>
+       <widget class="QPushButton" name="deleteButton">
+        <property name="minimumSize">
+         <size>
+          <width>150</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>150</width>
+          <height>16777215</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>Delete</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="cancelButton">
+        <property name="minimumSize">
+         <size>
+          <width>150</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>150</width>
+          <height>16777215</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>Cancel</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

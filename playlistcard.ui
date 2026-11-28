@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PlaylistCard</class>
+ <widget class="QFrame" name="PlaylistCard">
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>250</width>
+    <height>250</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>250</width>
+    <height>250</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>250</width>
+    <height>250</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Frame</string>
+  </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">[theme=&quot;dark&quot;]  QFrame#PlaylistCard{
+background-color: #303030;
+border-radius:7px;
+}
+[theme=&quot;dark&quot;]  QFrame#PlaylistCard::hover{
+background-color: #404040;
+border-radius:7px;
+}
+
+[theme=&quot;dark&quot;] QPushButton{
+color:none;
+background-color:rgba(0,0,0,0);
+border-radius:7px;
+}
+[theme=&quot;dark&quot;]  QPushButton:hover{
+background-color:rgba(0,0,0,0);
+}
+[theme=&quot;dark&quot;] QPushButton:pressed{
+background-color:rgba(0,0,0,0);
+}
+
+[theme=&quot;light&quot;] QFrame#PlaylistCard {
+    background-color: #E0E0E0; 
+    border-radius: 7px;
+}
+
+[theme=&quot;light&quot;] QFrame#PlaylistCard {
+    background-color: #D0D0D0; 
+    border-radius: 7px;
+}
+
+[theme=&quot;light&quot;] QFrame#PlaylistCard::hover {
+    background-color: #C0C0C0; 
+}
+
+[theme=&quot;light&quot;] QPushButton {
+    color: none;
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 7px;
+}
+
+[theme=&quot;light&quot;] QPushButton:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+[theme=&quot;light&quot;] QPushButton:pressed {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+[theme=&quot;light&quot;] QLabel#image[isDefaultImage=&quot;true&quot;] {
+    qproperty-pixmap: url(:/new/icons/Images/default_playlist_black.png);
+	padding-top: 33%;
+    padding-bottom: 33%;
+    padding-left: 33%;
+    padding-right: 33%;
+}
+
+[theme=&quot;dark&quot;] QLabel#image[isDefaultImage=&quot;true&quot;] {
+    qproperty-pixmap: url(:/new/icons/Images/default_playlist_white.png);
+	padding-top: 33%;
+    padding-bottom: 33%;
+    padding-left: 33%;
+    padding-right: 33%;
+}
+
+QLabel#image {
+	border-radius: 10px;
+}
+</string>
+  </property>
+  <property name="frameShape">
+   <enum>QFrame::Shape::Box</enum>
+  </property>
+  <property name="isDefaultImage" stdset="0">
+   <bool>true</bool>
+  </property>
+  <widget class="QLabel" name="image">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>200</width>
+     <height>200</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="text">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>220</y>
+     <width>200</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>Playlist Name</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="mainButton">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>250</width>
+     <height>250</height>
+    </rect>
+   </property>
+   <property name="mouseTracking">
+    <bool>false</bool>
+   </property>
+   <property name="tabletTracking">
+    <bool>false</bool>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::FocusPolicy::NoFocus</enum>
+   </property>
+   <property name="acceptDrops">
+    <bool>false</bool>
+   </property>
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <zorder>mainButton</zorder>
+  <zorder>text</zorder>
+  <zorder>image</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
