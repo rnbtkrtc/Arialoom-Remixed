@@ -905,7 +905,7 @@ void MainWindow::startDownload() {
     ui->addToQueueButton->setEnabled(false);
     isFfmpegReady([this](bool ffmpegIsPresent){
         if(!ffmpegIsPresent){
-            showDownloadError("Ffmpeg is either not installed or has missing codecs. For more information visit: ");
+            showDownloadError("Ffmpeg is either not installed or has missing codecs. For more information visit: https://github.com/rnbtkrtc/Arialoom-Remixed");
             return;
         }
         ensureYtDlpInstalled([this](bool ytDlpReady){
