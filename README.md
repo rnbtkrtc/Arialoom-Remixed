@@ -9,6 +9,7 @@ This is a simple music app I made back in late 2023 while learning OOP with C++.
 The reason it's called *Remixed* is because I made an earlier version in Python called **Arialoom** in late 2022 / early 2023.
 
 ## Visual
+<img width="1106" height="645" alt="output-onlinepngtools(7)" src="https://github.com/user-attachments/assets/5f2db4d8-ab4d-4949-b1fe-0903268fd678" />
 
 
 ## Features
