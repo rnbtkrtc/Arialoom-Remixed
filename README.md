@@ -46,3 +46,18 @@ The reason it's called *Remixed* is because I made an earlier version in Python 
 >    ```
 >    *(On Windows: `yt-dlp.exe --update-to nightly`)*
 > 2. **Wait for an automatic update:** Wait for the `yt-dlp` team to push a stable fix, the app will automatically update `yt-dlp` based on your configured update interval.
+
+## Built With
+
+- C++17 with Qt Widgets and Qt Multimedia for the desktop application
+- `yt-dlp` for media downloading
+- `ffmpeg` for audio conversion
+- `deno` as the JavaScript runtime for `yt-dlp`
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/cplusplus/00599C" alt="C++" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qt/41CD52" alt="Qt" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/yt-dlp.svg" alt="yt-dlp" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ffmpeg/007808" alt="FFmpeg" height="48" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/deno/000000" alt="Deno" height="48" />
+</p>
